@@ -16,7 +16,6 @@ An interactive Tableau dashboard and story that analyze sales revenue, cost, and
 - **Profit margin is steady at about 37%** across regions. Differences in profit come from sales volume, not pricing or cost.
 - **California is the top state**, with about $17M in revenue, far ahead of any other state.
 - **No single category dominates.** Tech Accessories (3.2%) and Office Furniture (3.0%) lead, and most categories each contribute 1.5–2.6% of revenue.
-- **Note on the monthly charts:** they combine all years by month. Because the data starts in June 2018, January–May include two years and June–December include three, so the jump in June is mostly from the extra year, not seasonality.
 
 ## Methods
 
@@ -52,11 +51,10 @@ Filled map of the selected metric by state.
 ![State Map](images/state_map.png)
 
 ### Revenue vs Profit Over Time
-Monthly trend of total revenue and net profit (all years combined by month).
+Dual-axis line chart of total revenue and net profit by month, June 2018 to December 2020.
 ![Revenue vs Profit Over Time](images/revenue_vs_profit_over_time.png)
 
 ## Files
 
 - `sales_performance.twbx` — packaged Tableau workbook (open in Tableau Desktop or Tableau Public)
-- `sales_dashboard.pdf` — PDF export of the worksheets
 - `images/` — individual chart images

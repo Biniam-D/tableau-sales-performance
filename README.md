@@ -2,6 +2,8 @@
 
 An interactive Tableau dashboard and story that analyze sales revenue, cost, and profit by region, state, product category, and month.
 
+**[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/biniam.d5738/viz/Sales_Tableau_3/RevenuebyRegionBiniamDegaga)**
+
 **Tools:** Tableau (relational data model, calculated fields, parameters, table calculations, LOD expressions, maps, reference lines and trend lines)
 
 ## Data
@@ -57,4 +59,5 @@ Dual-axis line chart of total revenue and net profit by month, June 2018 to Dece
 ## Files
 
 - `sales_performance.twbx` — packaged Tableau workbook (open in Tableau Desktop or Tableau Public)
+- [Interactive version on Tableau Public](https://public.tableau.com/app/profile/biniam.d5738/viz/Sales_Tableau_3/RevenuebyRegionBiniamDegaga)
 - `images/` — individual chart images
